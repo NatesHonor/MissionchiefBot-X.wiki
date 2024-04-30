@@ -3,15 +3,15 @@
 Welcome to the MissionchiefBot wiki! This wiki serves as a comprehensive guide to using MissionchiefBot, a powerful Discord bot designed to enhance your experience with the popular emergency services simulation game, Mission Chief.
 Navigation
 
-    [About]()
-    [Installation]()
-    [Configuration]()
-    [Usage]()
-    [Commands]()
-    [FAQs]()
-    [Support]()
-    [Contributing]()
-    [License]()
+    [About](https://github.com/NatesHonor/MissionchiefBot/wiki#about)
+    [Installation](https://github.com/NatesHonor/MissionchiefBot/wiki#installation)
+    [Configuration](https://github.com/NatesHonor/MissionchiefBot/wiki#configuration)
+    [Usage](https://github.com/NatesHonor/MissionchiefBot/wiki#usage)
+    [Commands](https://github.com/NatesHonor/MissionchiefBot/wiki#commands)
+    [FAQs](https://github.com/NatesHonor/MissionchiefBot/wiki#faqs)
+    [Support](https://github.com/NatesHonor/MissionchiefBot/wiki#support)
+    [Contributing](https://github.com/NatesHonor/MissionchiefBot/wiki#contributing)
+    [License](https://github.com/NatesHonor/MissionchiefBot/wiki#license)
 
 # About
 
