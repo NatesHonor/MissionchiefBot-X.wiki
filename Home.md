@@ -3,15 +3,15 @@
 Welcome to the MissionchiefBot wiki! This wiki serves as a comprehensive guide to using MissionchiefBot, a powerful Discord bot designed to enhance your experience with the popular emergency services simulation game, Mission Chief.
 Navigation
 
-    [About](https://chat.openai.com/c/ee69a204-d18b-4217-8c7d-93bf983396e0#about)
-    [Installation](https://chat.openai.com/c/ee69a204-d18b-4217-8c7d-93bf983396e0#installation)
-    [Configuration](https://chat.openai.com/c/ee69a204-d18b-4217-8c7d-93bf983396e0#configuration)
-    [Usage](https://chat.openai.com/c/ee69a204-d18b-4217-8c7d-93bf983396e0#usage)
-    [Commands](https://chat.openai.com/c/ee69a204-d18b-4217-8c7d-93bf983396e0#commands)
-    [FAQs](https://chat.openai.com/c/ee69a204-d18b-4217-8c7d-93bf983396e0#faqs)
-    [Support](https://chat.openai.com/c/ee69a204-d18b-4217-8c7d-93bf983396e0#support)
-    [Contributing](https://chat.openai.com/c/ee69a204-d18b-4217-8c7d-93bf983396e0#contributing)
-    [License](https://chat.openai.com/c/ee69a204-d18b-4217-8c7d-93bf983396e0#license)
+    [About]()
+    [Installation]()
+    [Configuration]()
+    [Usage]()
+    [Commands]()
+    [FAQs]()
+    [Support]()
+    [Contributing]()
+    [License]()
 
 About
 
