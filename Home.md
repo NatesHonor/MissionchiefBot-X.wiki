@@ -13,25 +13,29 @@ Navigation
     [Contributing]()
     [License]()
 
-About
+# About
 
 MissionchiefBot is a Discord bot created to streamline and enhance gameplay in Mission Chief, a browser-based simulation game where players manage emergency services such as police, fire, medical, and technical units to respond to incidents and emergencies in various cities around the world.
-Installation
+# Installation
 
 To install MissionchiefBot on your Discord server, follow the instructions provided in the [README](https://github.com/NatesHonor/MissionchiefBot#-installation) of the GitHub repository.
-Configuration
+
+# Configuration
 
 Configure MissionchiefBot to suit your server's needs by setting up the required parameters in the config.ini file. Refer to the [Configuration](https://github.com/NatesHonor/MissionchiefBot#%EF%B8%8F-configuration) section for detailed instructions.
 Usage
 
 Once installed and configured, use MissionchiefBot to automate tasks, receive notifications, and enhance your gameplay experience in Mission Chief. Refer to the [Usage](https://github.com/NatesHonor/MissionchiefBot#%EF%B8%8F-usage) section for examples and guidelines.
-Commands
+
+# Commands
 
 Explore the various commands available in MissionchiefBot to interact with the bot and perform actions within your Discord server. Use the !help command to view the list of available commands and their usage.
-FAQs
+
+# FAQs
 
 Find answers to frequently asked questions about MissionchiefBot in the [FAQs](https://github.com/NatesHonor/MissionchiefBot/wiki/FAQs) section. If you have a question that's not answered here, feel free to ask in our support server.
-Support
+
+# Support
 
 Join our support server on Discord for assistance with MissionchiefBot, troubleshooting, and community interaction. Our team and fellow players are here to help you!
 Contributing
