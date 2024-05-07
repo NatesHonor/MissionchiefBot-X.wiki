@@ -1,7 +1,8 @@
 # MissionchiefBot Wiki
 
 Welcome to the MissionchiefBot wiki! This wiki serves as a comprehensive guide to using MissionchiefBot, a powerful bot designed to enhance your experience with the popular emergency services simulation game, Mission Chief.
-Navigation
+
+# Navigation
 
     [About](https://github.com/NatesHonor/MissionchiefBot/wiki#about)
     [Installation](https://github.com/NatesHonor/MissionchiefBot/wiki#installation)
