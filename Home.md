@@ -4,15 +4,15 @@ Welcome to the MissionchiefBot wiki! This wiki serves as a comprehensive guide t
 
 # Navigation
 
-    [About](https://github.com/NatesHonor/MissionchiefBot/wiki#about)
-    [Installation](https://github.com/NatesHonor/MissionchiefBot/wiki#installation)
-    [Configuration](https://github.com/NatesHonor/MissionchiefBot/wiki#configuration)
-    [Usage](https://github.com/NatesHonor/MissionchiefBot/wiki#usage)
-    [Commands](https://github.com/NatesHonor/MissionchiefBot/wiki#commands)
-    [FAQs](https://github.com/NatesHonor/MissionchiefBot/wiki#faqs)
-    [Support](https://github.com/NatesHonor/MissionchiefBot/wiki#support)
-    [Contributing](https://github.com/NatesHonor/MissionchiefBot/wiki#contributing)
-    [License](https://github.com/NatesHonor/MissionchiefBot/wiki#license)
+[About](https://github.com/NatesHonor/MissionchiefBot/wiki#about)
+[Installation](https://github.com/NatesHonor/MissionchiefBot/wiki#installation)
+[Configuration](https://github.com/NatesHonor/MissionchiefBot/wiki#configuration)
+[Usage](https://github.com/NatesHonor/MissionchiefBot/wiki#usage)
+[Commands](https://github.com/NatesHonor/MissionchiefBot/wiki#commands)
+[FAQs](https://github.com/NatesHonor/MissionchiefBot/wiki#faqs)
+[Support](https://github.com/NatesHonor/MissionchiefBot/wiki#support)
+[Contributing](https://github.com/NatesHonor/MissionchiefBot/wiki#contributing)
+[License](https://github.com/NatesHonor/MissionchiefBot/wiki#license)
 
 # About
 
